@@ -1,1 +1,1 @@
-{"reportName":"Playwright E-Commerce Regression","testRuns":[],"statistic":{"failed":75,"broken":0,"skipped":0,"passed":36,"unknown":0,"total":111},"time":{"start":1798535285228,"stop":1798535329550,"duration":44322,"minDuration":2,"maxDuration":8080,"sumDuration":60232}}
+{"reportName":"Playwright E-Commerce Regression","testRuns":[],"statistic":{"failed":75,"broken":0,"skipped":0,"passed":36,"unknown":0,"total":111},"time":{"start":1798621208859,"stop":1798621272724,"duration":63865,"minDuration":2,"maxDuration":7748,"sumDuration":69898}}
